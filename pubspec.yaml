@@ -1,8 +1,8 @@
 name: ar_flutter_reloaded
-description: Flutter plugin for creating immersive and collaborative Augmented Reality (AR) experiences. Supports ARKit for iOS and ARCore for Android, enabling seamless cross-platform AR development with the latest Flutter and Android versions.
+description: Experimental Flutter AR plugin targeting ARCore on Android and ARKit on iOS; current runtime compatibility is under review.
 version: 0.0.1
 #homepage: https://lars.carius.io
-repository: https://github.com/CariusLars/ar_flutter_reloaded
+repository: https://github.com/TheJenilDGohel/ar_flutter_reloaded
 
 environment:
   sdk: '>=3.2.2 <4.0.0'
