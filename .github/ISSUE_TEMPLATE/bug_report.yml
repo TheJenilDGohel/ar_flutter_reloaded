@@ -1,0 +1,39 @@
+name: Report an AR bug
+description: Report a reproducible local AR issue, even if you cannot fix it yourself.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Search existing issues and PR #1 first. Only report non-sensitive bugs. Never post private keys, tokens, identifiers, exact location, or private camera footage. For a vulnerability, start with a private report where supported; do not disclose details publicly."
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Affected platform
+      options:
+        - Android / ARCore
+        - iOS / ARKit
+        - Dart / Flutter
+        - Both platforms
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Version and environment
+      description: "Include the repository commit, Flutter/Dart version and OS/device model if known. Use N/A for unknown details; omit serial numbers."
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps, expected behavior, and what actually happened
+      description: "A tiny local scene or redacted reproduction is enough. No cloud account, paid service, or PR required."
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Optional redacted logs or example
+      description: "Record SDK/toolchain details if relevant. Do not upload private images or credentials."
